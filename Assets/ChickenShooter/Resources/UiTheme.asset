@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2a6526488419ed4db4f715ea2859cf1, type: 3}
+  m_Name: UiTheme
+  m_EditorClassIdentifier: 
+  DisplayFont: {fileID: 12800000, guid: f654c73242a84f2fda6fceab6cd67754, type: 3}
+  BodyFont: {fileID: 12800000, guid: a3f01e488201212d999c29f00bc8571f, type: 3}
+  MonoFont: {fileID: 12800000, guid: b75d16d7fa910bf3183c5f6a3ebc8bbf, type: 3}
+  RoundedFill: {fileID: 21300000, guid: 92bb8a965ee6159139956766ce6d8f1d, type: 3}
+  RoundedOutline: {fileID: 21300000, guid: 90e45adfe11311f6ea74f7bbb99a72ca, type: 3}
+  ButtonPlate: {fileID: 21300000, guid: cafdc261f3a4b6530a7f88258bb3c47e, type: 3}
+  Pill: {fileID: 21300000, guid: 17ed3ef88a1140050bce930bb02e928f, type: 3}
+  BarFill: {fileID: 21300000, guid: c8764a7fa9ddb648faf8cd818362581c, type: 3}
+  SliderKnob: {fileID: 21300000, guid: 01f652b7ba83a5d999e595cd8ff53ad4, type: 3}
+  MissileIcon: {fileID: 21300000, guid: 2494de79233d8b8f2ba0c9de20d7b8b6, type: 3}
+  BossIcon: {fileID: 21300000, guid: 8235e0385abd9bded875835ae774a47e, type: 3}
+  BoltIcon: {fileID: 21300000, guid: 381a9c51da9249fc7806fc33064339bd, type: 3}
+  PauseIcon: {fileID: 21300000, guid: 86e81d693cefec8a2bab805ac70ab559, type: 3}
+  AudioIcon: {fileID: 21300000, guid: 4f496e28af8cbfda191e323866a13514, type: 3}
+  FeatherParticle: {fileID: 21300000, guid: f2e2773a26513de89b45ac3201235ae8, type: 3}
+  GlowParticle: {fileID: 21300000, guid: db379b49d4c17d282bbfdc3f9626f545, type: 3}
+  EggShardParticle: {fileID: 21300000, guid: ccbebc8758e8df1c5acc7d310f025c48, type: 3}
+  ChickenBaseSprite: {fileID: 21300000, guid: 3846b7886f9f7fdf9a86f5a962539f58, type: 3}
+  ChickenArmorSprite: {fileID: 21300000, guid: f0f57de2f0d019df0a142c5733f60cc1, type: 3}
+  ChickenAlienSprite: {fileID: 21300000, guid: 22b3bfc1812058bf5902fd1706b403be, type: 3}
+  FoodSprite: {fileID: 21300000, guid: 71c6e9571d9f41e9adc75504a284a045, type: 3}
+  GiftSprite: {fileID: 21300000, guid: ce9dd567bf1a69652a41511c9f6a579e, type: 3}
+  BloomShader: {fileID: 4800000, guid: 0dae12b8d6a5c9d35a624d49dab50508, type: 3}
+  FlashShader: {fileID: 4800000, guid: d1653a406db233bdb99d1eee99a7e6ce, type: 3}
